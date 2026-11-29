@@ -1,0 +1,33 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "os": "Windows",
+    "seed": 42
+  },
+  "schema_mapping_obfuscated_7_cols": {
+    "keyword_baseline_exact_matches": "2/7",
+    "ai_router_exact_matches": "7/7",
+    "ai_silent_misroutes": 0,
+    "ai_routing_latency_s": 305.74
+  },
+  "contract_quarantine_50_rows": {
+    "expected_defects": 5,
+    "quarantined_rows": 5,
+    "processed_rows": 45,
+    "recall_pct": 100.0
+  },
+  "financial_reconciliation": {
+    "drift_paise": 0,
+    "rows_without_amount_isolated": 2
+  },
+  "security_and_governance": {
+    "raw_pans_leaked": 0,
+    "raw_names_leaked": 0,
+    "sqlite_immutability_triggers_passed": true
+  },
+  "throughput_10k_rows": {
+    "rows": 10000,
+    "runtime_seconds": 0.614,
+    "rows_per_second": 16298
+  }
+}

@@ -1,0 +1,16 @@
+# Virtual environments
+schemaguard_env/
+.venv/
+
+# Python & pytest cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+
+# Local databases & outputs
+*.db
+*.csv
+!data/messy_feed.csv
